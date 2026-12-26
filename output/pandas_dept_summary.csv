@@ -1,0 +1,5 @@
+department,students_count,exams_taken,avg_score,median_score,min_score,max_score,std_score,avg_attendance,pass_rate_pct
+Mechanical Engineering,2,10,71.4,67.0,57.0,86.0,12.02,77.2,100.0
+Civil Engineering,2,10,69.0,70.5,42.0,93.0,17.36,73.0,90.0
+Communications and Electronics,4,23,67.57,69.0,44.0,88.0,13.88,82.09,86.96
+Computer Engineering,4,21,66.48,65.0,42.0,96.0,16.22,82.81,80.95
